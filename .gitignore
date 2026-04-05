@@ -1,0 +1,29 @@
+# OS Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.iml
+.env.local
+
+# Node (if using any Node tools)
+node_modules/
+npm-debug.log
+
+# Compiled files
+*.class
+*.jar
+*.o
+
+# Build directories
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.log
